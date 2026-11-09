@@ -16,8 +16,8 @@ st.set_page_config(page_title="MediAI Diagnostics - Chẩn Đoán Y Tế Thông 
 
 # ==== CẤU HÌNH CỐ ĐỊNH ====
 # Vui lòng thay thế bằng khóa API thật của bạn
-PINECONE_API_KEY = "pcsk_FaSWf_RgiDQcik3nam91BBv9FfmruSi9Ap86a6rbRA2Rma2BwqiQMzk98u7Xq5cbo2AME"  # ✅ Thay bằng key thật
-GOOGLE_API_KEY = "AIzaSyDatHVH_SY6HyY9whlJQOSCe_NeaQEWSgQ"    # ✅ Thay bằng key thật
+PINECONE_API_KEY = os.environ["PINECONE_API_KEY"]  # set in your environment, never in code
+GOOGLE_API_KEY = os.environ["GOOGLE_API_KEY"]  # set in your environment, never in code
 INDEX_NAME = "skin"
 MODEL_WEIGHTS_FILE = "best_model.h5"
 

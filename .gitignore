@@ -1,0 +1,11 @@
+# Secrets
+.env
+
+# Model weights (large, kept out of the repo)
+*.h5
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

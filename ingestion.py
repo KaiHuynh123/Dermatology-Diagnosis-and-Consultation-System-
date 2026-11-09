@@ -6,8 +6,8 @@ from langchain_google_genai import GoogleGenerativeAIEmbeddings
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 # ==== 1. CẤU HÌNH API ====
-PINECONE_API_KEY = "pcsk_FaSWf_RgiDQcik3nam91BBv9FfmruSi9Ap86a6rbRA2Rma2BwqiQMzk98u7Xq5cbo2AME"
-GOOGLE_API_KEY = "AIzaSyDatHVH_SY6HyY9whlJQOSCe_NeaQEWSgQ"
+PINECONE_API_KEY = os.environ["PINECONE_API_KEY"]  # set in your environment, never in code
+GOOGLE_API_KEY = os.environ["GOOGLE_API_KEY"]  # set in your environment, never in code
 INDEX_NAME = "skin"
 DIMENSION = 768
 CHUNK_SIZE = 200

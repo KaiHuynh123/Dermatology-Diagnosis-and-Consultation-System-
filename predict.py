@@ -12,8 +12,8 @@ from tensorflow.keras.applications import EfficientNetB4
 from tensorflow.keras.layers import GlobalAveragePooling2D, Dropout, Dense
 from tensorflow.keras.models import Model
 # ==== CẤU HÌNH API ====
-PINECONE_API_KEY = "pcsk_FaSWf_RgiDQcik3nam91BBv9FfmruSi9Ap86a6rbRA2Rma2BwqiQMzk98u7Xq5cbo2AME"  # ✅ Thay bằng key thật
-GOOGLE_API_KEY = "AIzaSyDatHVH_SY6HyY9whlJQOSCe_NeaQEWSgQ"    # ✅ Thay bằng key thật
+PINECONE_API_KEY = os.environ["PINECONE_API_KEY"]  # set in your environment, never in code
+GOOGLE_API_KEY = os.environ["GOOGLE_API_KEY"]  # set in your environment, never in code
 INDEX_NAME = "skin"
 
 # ==== KHỞI TẠO ====
